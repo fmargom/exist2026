@@ -4,7 +4,8 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.11](https://img.shields.io/badge/python-3.11-blue.svg)](https://www.python.org/)
-[![Paper](https://img.shields.io/badge/paper-CLEF%202026-b31b1b.svg)](paper/paper_562.pdf)
+[![Published paper](https://img.shields.io/badge/paper-CLEF%202026-b31b1b.svg)](https://clef-staging.pages.dev/paper174.pdf)
+[![Official results](https://img.shields.io/badge/results-EXIST%202026-0b6e4f.svg)](https://clef-staging.pages.dev/paper152.pdf)
 [![Ranked #1](https://img.shields.io/badge/EXIST%202026-Ranked%20%231-gold.svg)](results/RESULTS.md)
 
 > ## 🥇 Best-ranked system at EXIST 2026 Task 2
@@ -14,7 +15,8 @@
 > - **Task 2.2 — Source-intention classification (soft):** 1st of 117
 > - **Task 2.2 — Source-intention classification (hard):** 1st of 186
 >
-> Full leaderboard positions in [`results/RESULTS.md`](results/RESULTS.md).
+> Full leaderboard positions in [`results/RESULTS.md`](results/RESULTS.md) and in the
+> [official EXIST 2026 overview](https://clef-staging.pages.dev/paper152.pdf).
 
 This repository contains the full pipeline behind the Ordantis runs for EXIST 2026 Task 2:
 binary sexism detection (2.1), source-intention classification (2.2) and multi-label sexism
@@ -27,8 +29,10 @@ with the OCR, encoded with **XLM-RoBERTa** or a **multilingual Longformer**, and
 and **Ekman emotion** features before a probabilistic decision. Training uses **soft (annotator-
 distribution) targets** rather than majority labels (Learning with Disagreement).
 
-> 📄 Full write-up: [`paper/paper_562.pdf`](paper/paper_562.pdf) ·
-> Detailed technical report (Spanish): [`docs/informe_es.md`](docs/informe_es.md)
+> 📄 [Published paper](https://clef-staging.pages.dev/paper174.pdf) ·
+> [repository copy](paper/gemf-clef-2026.pdf) ·
+> [paper-to-code guide](docs/paper-summary.md) ·
+> [technical report (Spanish)](docs/informe_es.md)
 
 ---
 
@@ -36,7 +40,11 @@ distribution) targets** rather than majority labels (Learning with Disagreement)
 
 **"Gemini-Enriched Probabilistic Modeling for Multimodal Sexism Characterization in Memes"**
 (Sergio Ortiz Montesinos, Fernando Martínez Gómez — UPV / Ordantis; CLEF 2026 Working Notes) —
-[`paper/paper_562.pdf`](paper/paper_562.pdf).
+[published PDF](https://clef-staging.pages.dev/paper174.pdf).
+
+The repository includes a byte-identical [archival copy](paper/gemf-clef-2026.pdf). The
+[paper-to-code guide](docs/paper-summary.md) maps the publication's claims, tables and experiments
+to the relevant source files, result artifacts and submitted runs.
 
 The paper describes the system, the design decisions and the official analysis. Its main points:
 
@@ -67,7 +75,9 @@ The paper describes the system, the design decisions and the official analysis. 
 ## Official results
 
 Official EXIST 2026 leaderboards (PyEvALL), all runs and languages in
-[`results/RESULTS.md`](results/RESULTS.md) — raw spreadsheets in [`results/`](results/).
+[`results/RESULTS.md`](results/RESULTS.md) — raw spreadsheets in [`results/`](results/) and
+independent confirmation in the
+[official EXIST 2026 overview](https://clef-staging.pages.dev/paper152.pdf).
 
 **Three first places — each #1 across ALL instances, Spanish and English simultaneously:**
 
@@ -125,11 +135,12 @@ exist2026-ordantis/
 ├── README.md
 ├── requirements.txt        # Python dependencies
 ├── .env.example            # template for the Gemini API key (copy to .env)
-├── paper/                  # CLEF 2026 working-notes paper (paper_562.pdf)
+├── paper/                  # published CLEF 2026 paper + canonical-link notes
 ├── results/                # official EXIST 2026 leaderboards (xlsx) + RESULTS.md summary
 ├── submissions/            # the 18 final Ordantis run files (the deliverable)
 ├── docs/
 │   ├── architecture.md     # GEMF architecture in detail
+│   ├── paper-summary.md    # paper contributions, evidence, limitations and code map
 │   ├── reproducibility.md  # step-by-step reproduction guide
 │   ├── runs.md             # mapping: each of the 18 runs → script + config
 │   ├── gemini_prompt.md    # exact offline Gemini prompt (paper Appendix A)
@@ -229,7 +240,8 @@ Evaluation uses **PyEvALL** (official ICM / ICM-Soft). The 18 files already subm
   title     = {Gemini-Enriched Probabilistic Modeling for Multimodal Sexism Characterization in Memes},
   author    = {Ortiz Montesinos, Sergio and Mart{\'i}nez G{\'o}mez, Fernando},
   booktitle = {Working Notes of CLEF 2026 -- Conference and Labs of the Evaluation Forum},
-  year      = {2026}
+  year      = {2026},
+  url       = {https://clef-staging.pages.dev/paper174.pdf}
 }
 ```
 

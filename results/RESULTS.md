@@ -1,10 +1,15 @@
 # Official EXIST 2026 leaderboard results — Ordantis
 
-Source: the official EXIST 2026 result spreadsheets in this folder
+Sources: the official EXIST 2026 result spreadsheets in this folder
 (`EXIST2026_TASK2_1_RESULTS.xlsx`, `..._2_...`, `..._3_...`), computed with the
 [PyEvALL](https://github.com/EvALLTEAM/PyEvALL) framework. Each subtask is scored **Soft-Soft** and
 **Hard-Hard**, over **ALL** instances and per language (**ES**, **EN**). Ranks are global positions
 on each leaderboard; three runs (`Ordantis_1/2/3`) were submitted per subtask and setting.
+
+The published sources are the
+[GEMF CLEF 2026 paper](https://clef-staging.pages.dev/paper174.pdf) and the
+[official EXIST 2026 overview](https://clef-staging.pages.dev/paper152.pdf). The local spreadsheets
+and submitted run files remain the machine-readable evidence behind the tables below.
 
 Metrics: **ICM** and **ICM-Norm** are the official ranking metrics (higher is better); **F1** is the
 hard secondary metric; **CE** is the soft cross-entropy (lower is better).

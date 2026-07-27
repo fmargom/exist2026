@@ -94,5 +94,6 @@ head), warmup+linear schedule, gradient accumulation/clipping, BF16 autocast, ea
 validation ICM-Soft. Task 2.2 soft runs add Platt scaling; Task 2.3 uses category-wise thresholds
 and (in some runs) WeightedRandomSampler for minority categories.
 
-See the paper (`paper/paper_562.pdf`) §7–§9 for the formal description and
+See the [published paper](https://clef-staging.pages.dev/paper174.pdf) §7–§9 for the formal
+description, the [paper-to-code guide](paper-summary.md) for the evidence map, and
 [`informe_es.md`](informe_es.md) for the detailed engineering rationale.
