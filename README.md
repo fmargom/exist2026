@@ -35,7 +35,7 @@ Instead of asking a single AI model to guess from raw pixels, we designed a **tw
 
 ---
 
-## 🧠 What This Project Demonstrates (For Recruiters)
+## 🧠 What This Project Demonstrates
 
 This project showcases my experience taking a complex **Applied AI & Research** problem from initial hypothesis to a **#1 ranked, peer-reviewed system**:
 
